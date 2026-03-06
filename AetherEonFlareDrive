@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aether Nexus: Fusion-driven ecosystem for space exploration, sentient nanobots, and cultural harmony across generations.">
+    <title>Aether Nexus - Building the Future</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #000022, #001144);
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 10;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #00ffcc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            color: #ff00ff;
+        }
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: url('https://via.placeholder.com/1920x1080/000022/001144?text=Cosmic+Background') no-repeat center/cover;
+        }
+        .hero h1 {
+            font-size: 4em;
+            margin: 0;
+            text-shadow: 0 0 10px #00ffcc;
+        }
+        .hero p {
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        .hero button {
+            background: #00ffcc;
+            border: none;
+            padding: 15px 30px;
+            color: #000022;
+            font-size: 1.2em;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .hero button:hover {
+            background: #ff00ff;
+            color: #ffffff;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h2 {
+            text-align: center;
+            color: #00ffcc;
+            margin-bottom: 40px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        #swarm-simulation {
+            height: 300px;
+            background: #000000;
+            position: relative;
+            overflow: hidden;
+        }
+        .particle {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background: #00ffcc;
+            border-radius: 50%;
+            animation: move 5s infinite linear;
+        }
+        @keyframes move {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(100px, 100px); }
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            margin: 10px 0;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: #ffffff;
+        }
+        button[type="submit"] {
+            background: #00ffcc;
+            border: none;
+            padding: 10px;
+            color: #000022;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8);
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5em; }
+            .hero p { font-size: 1.2em; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#tech">Technologies</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="home" class="hero">
+        <h1>Aether Nexus</h1>
+        <p>Self-sustaining fusion ecosystem blending robotics, nanobots, and intergenerational peace.</p>
+        <button onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">Explore More</button>
+    </section>
+    
+    <section id="about">
+        <h2>About Aether Nexus</h2>
+        <p>Aether Nexus is a visionary project for a future where advanced tech harmonizes with human cultures. Powered by fusion, it features autonomous space operations, sentient swarms, and bio-archives preserving heritages like African American traditions through 777 generations.</p>
+    </section>
+    
+    <section id="tech">
+        <h2>Core Technologies</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200/001144/00ffcc?text=AetherForge" alt="AetherForge Rocket">
+                <h3>AetherForge</h3>
+                <p>Metallic hydrogen-fueled rockets for autonomous space missions and resource harvesting.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200/001144/ff00ff?text=Nexara+Swarmbots" alt="Nexara Swarmbots">
+                <h3>Nexara Swarmbots</h3>
+                <p>Self-replicating nanobots with evolutionary AI, potentially leading to emergent sentience.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200/001144/00ffcc?text=Bio-Rocketry" alt="Bio-Rocketry">
+                <h3>Bio-Rocketry</h3>
+                <p>Ethical harmony traits integrated for peace infrastructure and cultural preservation.</p>
+            </div>
+        </div>
+        <div id="swarm-simulation">
+            <!-- JavaScript will add particles -->
+        </div>
+    </section>
+    
+    <section id="culture">
+        <h2>Cultural Integration</h2>
+        <p>We ensure resilience for diverse heritages, including Afrofuturism and spiritual sovereignty, via digital bio-archives and harmony-engineered traits.</p>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 Aether Nexus. All rights reserved. | <a href="https://x.com/JamesMyers90018">Follow on X</a></p>
+    </footer>
+
+    <script>
+        // Simple swarm simulation
+        const simulation = document.getElementById('swarm-simulation');
+        for (let i = 0; i < 50; i++) {
+            const particle = document.createElement('div');
+            particle.classList.add('particle');
+            particle.style.left = `${Math.random() * 100}%`;
+            particle.style.top = `${Math.random() * 100}%`;
+            particle.style.animationDuration = `${Math.random() * 3 + 2}s`;
+            particle.style.animationDelay = `${Math.random() * 2}s`;
+            simulation.appendChild(particle);
+        }
+
+        // Form submission (placeholder - in real site, add backend)
+        document.querySelector('form').addEventListener('submit', (e...
